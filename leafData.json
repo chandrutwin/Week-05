@@ -1,0 +1,16 @@
+[
+{
+"TestCaseId" : "01",
+"userName" : "democsr",
+"passWord" : "crmsfa",
+"companyName" : "Nium",
+"firstName" : "Chandru",
+"lastName" : "Kumar",
+"source" : "Direct Mail",
+"marketingCampaign" : "DEMO_MKTG_CAMP",
+"industryIndex" : 6,
+"preferredCurrency" : 70,
+"country" : "India",
+"state" : "IN-CT"
+}
+]
